@@ -1,0 +1,142 @@
+{
+  "profiles": [
+    "Mega-bank (Bucket 4 GSIB)",
+    "Global Universal (Bucket 3)",
+    "Balanced GSIB (Bucket 2)",
+    "Trading-Weighted GSIB (Bucket 1)",
+    "Non-GSIB Pure-Play B-D",
+    "Regional / Boutique B-D"
+  ],
+  "delta_labels": [
+    "delta=0.05",
+    "delta=0.20"
+  ],
+  "delta05": {
+    "profiles": {
+      "Mega-bank (Bucket 4 GSIB)": {
+        "exposure_before": 983833.3333333334,
+        "exposure_after": 961274.9999999999,
+        "exposure_change": -0.022929,
+        "pnl_before": 3650.8333333333335,
+        "pnl_after": 3698.7916666666665,
+        "pnl_change": 0.0131363,
+        "rc_before": 10000.0,
+        "rc_after": 10000.0
+      },
+      "Global Universal (Bucket 3)": {
+        "exposure_before": 526500.0,
+        "exposure_after": 515937.5,
+        "exposure_change": -0.0200617,
+        "pnl_before": 2372.5,
+        "pnl_after": 2399.3125,
+        "pnl_change": 0.0113014,
+        "rc_before": 6500.0,
+        "rc_after": 6500.0
+      },
+      "Balanced GSIB (Bucket 2)": {
+        "exposure_before": 415700.0,
+        "exposure_after": 408605.0,
+        "exposure_change": -0.0170676,
+        "pnl_before": 2173.5,
+        "pnl_after": 2196.975,
+        "pnl_change": 0.0108006,
+        "rc_before": 6000.0,
+        "rc_after": 6000.0
+      },
+      "Trading-Weighted GSIB (Bucket 1)": {
+        "exposure_before": 244266.6666666667,
+        "exposure_after": 240500.0,
+        "exposure_change": -0.0154203,
+        "pnl_before": 1436.0000000000002,
+        "pnl_after": 1450.5,
+        "pnl_change": 0.0100975,
+        "rc_before": 4000.0,
+        "rc_after": 4000.0
+      },
+      "Non-GSIB Pure-Play B-D": {
+        "exposure_before": 38916.666666666664,
+        "exposure_after": 38355.833333333336,
+        "exposure_change": -0.0144111,
+        "pnl_before": 267.58333333333337,
+        "pnl_after": 269.5291666666667,
+        "pnl_change": 0.00727188,
+        "rc_before": 751.0,
+        "rc_after": 750.0
+      },
+      "Regional / Boutique B-D": {
+        "exposure_before": 14400.0,
+        "exposure_after": 14199.0,
+        "exposure_change": -0.0139583,
+        "pnl_before": 105.7,
+        "pnl_after": 106.57999999999998,
+        "pnl_change": 0.00832545,
+        "rc_before": 300.0,
+        "rc_after": 300.0
+      }
+    }
+  },
+  "delta20": {
+    "profiles": {
+      "Mega-bank (Bucket 4 GSIB)": {
+        "exposure_before": 983833.3333333334,
+        "exposure_after": 893600.0,
+        "exposure_change": -0.0917161,
+        "pnl_before": 3650.8333333333335,
+        "pnl_after": 3842.666666666667,
+        "pnl_change": 0.0525451,
+        "rc_before": 10000.0,
+        "rc_after": 10000.0
+      },
+      "Global Universal (Bucket 3)": {
+        "exposure_before": 526500.0,
+        "exposure_after": 484250.0,
+        "exposure_change": -0.0802469,
+        "pnl_before": 2372.5,
+        "pnl_after": 2479.75,
+        "pnl_change": 0.0452055,
+        "rc_before": 6500.0,
+        "rc_after": 6500.0
+      },
+      "Balanced GSIB (Bucket 2)": {
+        "exposure_before": 415700.0,
+        "exposure_after": 387320.0,
+        "exposure_change": -0.0682704,
+        "pnl_before": 2173.5,
+        "pnl_after": 2267.4,
+        "pnl_change": 0.0432022,
+        "rc_before": 6000.0,
+        "rc_after": 6000.0
+      },
+      "Trading-Weighted GSIB (Bucket 1)": {
+        "exposure_before": 244266.6666666667,
+        "exposure_after": 229760.0,
+        "exposure_change": -0.0593886,
+        "pnl_before": 1436.0000000000002,
+        "pnl_after": 1493.6000000000001,
+        "pnl_change": 0.0401114,
+        "rc_before": 4000.0,
+        "rc_after": 4000.0
+      },
+      "Non-GSIB Pure-Play B-D": {
+        "exposure_before": 38916.666666666664,
+        "exposure_after": 36703.333333333336,
+        "exposure_change": -0.0568737,
+        "pnl_before": 267.58333333333337,
+        "pnl_after": 276.41666666666663,
+        "pnl_change": 0.0330115,
+        "rc_before": 751.0,
+        "rc_after": 750.0
+      },
+      "Regional / Boutique B-D": {
+        "exposure_before": 14400.0,
+        "exposure_after": 13680.0,
+        "exposure_change": -0.05,
+        "pnl_before": 105.7,
+        "pnl_after": 109.16000000000001,
+        "pnl_change": 0.0327342,
+        "rc_before": 300.0,
+        "rc_after": 300.0
+      }
+    }
+  }
+}
